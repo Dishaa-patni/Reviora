@@ -1,5 +1,4 @@
-import dotenv from "dotenv"
-dotenv.config();
+import "dotenv/config";
 
 //to use this kind of dot env we added experimental approach in package.json
 
@@ -13,4 +12,3 @@ connectDB();
 app.listen(PORT , () => {
     console.log(`Server is running on ${PORT}`)
 })
-
